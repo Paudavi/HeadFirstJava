@@ -4,7 +4,6 @@ import javax.swing.*;
 import java.awt.*;
 import java.util.Random;
 
-import GUI.SimpleAnimation.MyDrawPanel;
 
 class AnotherSimpleAnimation {
     JFrame frame;
